@@ -90,8 +90,11 @@ The original data files are not included, so the notebooks cannot be fully re-ru
 ## Publications
 
 - Nakhostin Rouhi, M., Saberioon, M., Makki, M., Homayouni, S., Kiavarz, M., & Alavipanah, S. K. (2025). Unlocking urban soil secrets: machine learning and spectrometry in Berlin's heavy metal pollution study considering spatial data. *Environmental Monitoring and Assessment*, 197, 930. https://www.researchgate.net/publication/393806059_Unlocking_urban_soil_secrets_machine_learning_and_spectrometry_in_Berlin's_heavy_metal_pollution_study_considering_spatial_data
-- Nakhostinrouhi, M., Saberioon, M., Makki, M., Thestorf, K., Homayouni, S., Kiavarz, M., & Alavipanah, S. K. (2023). Prediction of Pb and Zn in urban soil using VIS-NIR-SWIR spectroscopy. EGU General Assembly 2023.
 
+## Presentations
+- Nakhostinrouhi, M., Itzerott, S., Milewski, R., Chabrillat, S., & Saberioon, M. (2025, April 8). Exploring key VNIR-SWIR bands for predicting nickel in an urban soil using eXML [Oral presentation]. Soil Health Now! 2025, Wageningen, the Netherlands.https://www.youtube.com/watch?v=FK7HPvLBcGw
+
+- Nakhostinrouhi, M., Saberioon, M., Makki, M., Thestorf, K., Homayouni, S., Kiavarz, M., & Alavipanah, S. K. (2023, April 25). Prediction of Pb and Zn in urban soil using VIS-NIR-SWIR spectroscopy [Oral presentation]. EGU General Assembly 2023, Vienna, Austria.
 ## Author
 
 **Mahsa Nakhostinrouhi**
