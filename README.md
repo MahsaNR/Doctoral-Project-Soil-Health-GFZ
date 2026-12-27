@@ -57,24 +57,6 @@ Best results published in the journal article:
 
 Separate models improved the predictions for farmland and traffic areas. The notebooks contain many more experiments, including weaker results, so individual values can differ from the article.
 
-### Selected figures
-
-**Soil reflectance spectra**
-
-![Soil reflectance spectra](figures/spectra.png)
-
-**Number of samples in the original land-use categories**
-
-![Samples per land-use category](figures/land_use_samples.png)
-
-**Zinc concentration in Berlin, interpolated with kriging (mg/kg)**
-
-![Zinc map of Berlin](figures/zinc_map.png)
-
-**Most important wavelengths (nm) for predicting zinc with SVR**
-
-![Important wavelengths for zinc](figures/important_bands_zinc.png)
-
 ## Main notebooks
 
 | Step | Notebook |
@@ -108,7 +90,7 @@ The original data files are not included, so the notebooks cannot be fully re-ru
 ## Publications
 
 - Nakhostin Rouhi, M., Saberioon, M., Makki, M., Homayouni, S., Kiavarz, M., & Alavipanah, S. K. (2025). Unlocking urban soil secrets: machine learning and spectrometry in Berlin's heavy metal pollution study considering spatial data. *Environmental Monitoring and Assessment*, 197, 930. https://www.researchgate.net/publication/393806059_Unlocking_urban_soil_secrets_machine_learning_and_spectrometry_in_Berlin's_heavy_metal_pollution_study_considering_spatial_data
-- Nakhostinrouhi, M., Saberioon, M., Makki, M., Thestorf, K., Homayouni, S., Kiavarz, M., & Alavipanah, S. K. (2023). Prediction of Pb and Zn in urban soil using VIS-NIR-SWIR spectroscopy. EGU General Assembly 2023, [EGU23-15539](https://meetingorganizer.copernicus.org/EGU23/EGU23-15539.html).
+- Nakhostinrouhi, M., Saberioon, M., Makki, M., Thestorf, K., Homayouni, S., Kiavarz, M., & Alavipanah, S. K. (2023). Prediction of Pb and Zn in urban soil using VIS-NIR-SWIR spectroscopy. EGU General Assembly 2023.
 
 ## Author
 
